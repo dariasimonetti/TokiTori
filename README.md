@@ -66,7 +66,81 @@ The SLM does not directly select primitive actions or define rewards.
 
 
 
-\## Project status
+\## Development environment
+
+
+
+The project is currently developed and tested on Windows using the following hardware:
+
+
+
+\- CPU: Intel Core i7-12700H
+
+\- RAM: 16 GB
+
+\- GPU: NVIDIA GeForce RTX 3060 Laptop GPU (6 GB VRAM)
+
+
+
+\### Environment setup
+
+
+
+Run the following commands from the project root:
+
+
+
+```
+
+conda env create -f environment.yml
+
+conda activate toki-tori-ai
+
+```
+
+
+
+The environment uses Python 3.11 and PyTorch with CUDA 12.8 support.
+
+
+
+The current dependency configuration targets Windows systems with a compatible NVIDIA GPU.
+
+
+
+\### Environment verification
+
+
+
+To verify the installed libraries, CPU and GPU computation, and Gymnasium integration:
+
+
+
+```
+
+python scripts/check\_environment.py
+
+```
+
+
+
+To verify that PPO training and evaluation work correctly:
+
+
+
+```
+
+python scripts/smoke\_test\_ppo.py
+
+```
+
+
+
+The PPO smoke test uses CartPole-v1 and is intended to validate the development environment, not to evaluate the performance of the final Toki Tori agent.
+
+
+
+\##Project status
 
 
 

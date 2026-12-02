@@ -4,5 +4,7 @@ channels:
   - conda-forge
 
 dependencies:
-  - python=3.11
-  - pip
+  - python=3.11.18
+  - pip=26.2.2
+  - pip:
+      - -r requirements.txt
