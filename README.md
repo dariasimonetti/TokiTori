@@ -1,4 +1,4 @@
-\# Toki Tori AI
+# Toki Tori AI
 
 
 
@@ -6,7 +6,7 @@ A university Artificial Intelligence project investigating hierarchical reinforc
 
 
 
-\## Project overview
+## Project overview
 
 
 
@@ -14,17 +14,17 @@ The project combines Proximal Policy Optimization (PPO) with a Small Language Mo
 
 
 
-\## Architecture
+## Architecture
 
 
 
-\- \*\*Environment:\*\* a custom discrete 2D grid-based environment inspired by Toki Tori.
+- **Environment:** a custom discrete 2D grid-based environment inspired by Toki Tori.
 
-\- \*\*Low-level agent:\*\* PPO, responsible for primitive action selection.
+- **Low-level agent:** PPO, responsible for primitive action selection.
 
-\- \*\*High-level agent:\*\* a pretrained SLM, responsible for strategic subgoal generation.
+- **High-level agent:** a pretrained SLM, responsible for strategic subgoal generation.
 
-\- \*\*Integration layer:\*\* converts structured subgoals into numerical representations for the PPO agent.
+- **Integration layer:** converts structured subgoals into numerical representations for the PPO agent.
 
 
 
@@ -32,41 +32,41 @@ The SLM does not directly select primitive actions or define rewards.
 
 
 
-\## Experimental objectives
+## Experimental objectives
 
 
 
-\- Develop a simplified puzzle environment with progressively increasing difficulty.
+- Develop a simplified puzzle environment with progressively increasing difficulty.
 
-\- Implement a random agent and a standalone PPO baseline.
+- Implement a random agent and a standalone PPO baseline.
 
-\- Integrate an SLM for high-level subgoal generation.
+- Integrate an SLM for high-level subgoal generation.
 
-\- Compare standalone PPO with the hierarchical PPO-SLM architecture.
+- Compare standalone PPO with the hierarchical PPO-SLM architecture.
 
-\- Evaluate performance and generalization on training and unseen level configurations.
-
-
-
-\## Technologies
+- Evaluate performance and generalization on training and unseen level configurations.
 
 
 
-\- Python 3.11
-
-\- Conda
-
-\- PyTorch
-
-\- Gymnasium
-
-\- Stable-Baselines3
-
-\- Git and GitHub
+## Technologies
 
 
 
-\## Development environment
+- Python 3.11
+
+- Conda
+
+- PyTorch
+
+- Gymnasium
+
+- Stable-Baselines3
+
+- Git and GitHub
+
+
+
+## Development environment
 
 
 
@@ -74,15 +74,15 @@ The project is currently developed and tested on Windows using the following har
 
 
 
-\- CPU: Intel Core i7-12700H
+- CPU: Intel Core i7-12700H
 
-\- RAM: 16 GB
+- RAM: 16 GB
 
-\- GPU: NVIDIA GeForce RTX 3060 Laptop GPU (6 GB VRAM)
+- GPU: NVIDIA GeForce RTX 3060 Laptop GPU (6 GB VRAM)
 
 
 
-\### Environment setup
+### Environment setup
 
 
 
@@ -108,7 +108,7 @@ The current dependency configuration targets Windows systems with a compatible N
 
 
 
-\### Environment verification
+### Environment verification
 
 
 
@@ -140,15 +140,14 @@ The PPO smoke test uses CartPole-v1 and is intended to validate the development 
 
 
 
-\##Project status
+## Project status
+
+- Phase 0 — Development environment and repository setup: Completed.
+- Phase 1 — Environment design and implementation: Next.
 
 
 
-Phase 0 — Development environment and repository setup.
-
-
-
-\## Author
+## Author
 
 
 
