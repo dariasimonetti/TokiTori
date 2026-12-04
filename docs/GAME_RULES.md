@@ -1,13 +1,13 @@
 # Toki Tori AI — Regole del gioco
 
-Versione 1.0 — 4 dicembre 2026  
-Stato: specifica progettuale approvata; implementazione e validazione ancora da effettuare. Revisione del tutor prevista in Fase 2.
+Versione 1.1 — 4 dicembre 2026  
+Stato: specifica progettuale definita; implementazione e validazione ancora da effettuare. Revisione del tutor prevista in Fase 2.
 
 ## 1. Scopo e fonti
 
 Ambiente puzzle-platformer 2D semplificato, comune a PPO Baseline, PPO + planner euristico, PPO + SLM e PPO + SLM + validazione/replanning. L'engine applica le regole, non sceglie subgoal, non risolve il rompicapo e non determina direttamente le ricompense.
 
-Riferimenti: traccia del professore, chiamata con Andrea del 30 novembre 2026, decisioni ENV-001–ENV-058 della Fase 1.
+Riferimenti: traccia del professore `ProgettoIA-Toki-Tori.pdf`, chiamata con Andrea del 30 novembre 2026 (trascrizione originale, passaggi su ambiente a griglia, meccaniche e VGDL), decisioni ENV-001–ENV-058 della Fase 1. Andrea ha autorizzato la semplificazione grafica, suggerito il congelamento temporaneo come possibilità ed escluso il teletrasporto. Il congelamento permanente e solido è una scelta progettuale, non ancora approvata dal tutor. VGDL/ASCII è un suggerimento per l'input dello SLM, non un vincolo sul motore.
 
 ## 2. Mappa e stato
 
@@ -93,6 +93,6 @@ Game Engine Python personalizzato, separato da Gymnasium, reward e Pygame. NumPy
 - Formalizzazione completa delle transizioni, incluse collisioni multiple, occupazione di scale da nemici e casi limite del congelamento; vincoli di validità delle mappe e del pattugliamento (superficie continua, assenza di sovrapposizioni iniziali).
 - Dimensioni e formato delle mappe, observation space, codifica dello stato, reward, seed, valori dei timeout, algoritmo del verificatore, test e rendering.
 - Input SLM: valutare ASCII ispirato a VGDL, testo, JSON o grafo nelle fasi successive; una mappa ASCII singola può perdere informazioni su elementi sovrapposti, quindi potrebbe servire metadata aggiuntivo.
-- Chiarire con Andrea il congelamento permanente e la gestione del subgoal al testing.
+- Chiarire con Andrea il congelamento permanente e la gestione del subgoal al testing; verificare direttamente la traccia del professore.
 
 Queste questioni non sono nuove decisioni approvate. Nessuna implementazione, mappa o compatibilità runtime è certificata da questo documento.
